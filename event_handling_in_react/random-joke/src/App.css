@@ -1,0 +1,35 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.joke-box {
+  padding: 50px;
+  text-align: center;
+  font-family: 'Segoe UI',sans-serif;
+  background: gray;
+  min-height: 100vh;
+}
+
+button {
+  padding: 10px 15px;
+  font-size: 16px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+.joke {
+  margin-top: 20px;
+  font-style: italic;
+  font-size: 18px;
+  color: #333;
+}

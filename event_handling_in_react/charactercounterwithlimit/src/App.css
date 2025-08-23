@@ -1,0 +1,25 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+textarea {
+  width: 80%;
+  height: 120px;
+  padding: 10px;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+p {
+  font-size: 16px;
+  color: #555;
+  margin-top: 10px;
+}
